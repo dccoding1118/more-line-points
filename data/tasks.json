@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T00:01:59+08:00",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T00:01:55+08:00",
   "tasks": [
     {
       "id": "C9uIQSr9NIjbDTVz",
@@ -8,9 +8,31 @@
       "channel_name": "LINE 購物",
       "channel_id": "@lineshopping_tw",
       "type": "app-checkin",
-      "day": 5,
+      "day": 6,
       "deep_link": "https://buy.line.me/?openExternalBrowser=1\u0026utm_source=app_event\u0026utm_medium=app_other\u0026utm_campaign=appcc251001",
       "page_url": "https://event.line.me/article/6b239d3e41d6780236afe3b3_3ed95f1d82c451c586dbe3421e086870ac406b4cc77028d6256dc1aa2c66124e?utm_source=app_event\u0026utm_medium=APP_sign\u0026utm_campaign=appcc261221"
+    },
+    {
+      "id": "wLwUFwZbMbJjdY3C",
+      "title": "202612限時購+1 第八彈",
+      "channel_name": "LINE購物品牌名店",
+      "channel_id": "@commercetw",
+      "type": "keyword",
+      "day": 1,
+      "keyword": "1226限時購8",
+      "deep_link": "https://line.me/R/oaMessage/@commercetw/?1226限時購8",
+      "page_url": "https://event.line.me/article/6b0f9215ea8ab2f568a901dc_47f60111b95b9c775c30414b7d8e2b17763196217ef37db5b8dff753a9e5fa4f?utm_source=OA\u0026utm_medium=brand_luckydraw\u0026utm_campaign=brandCPC20261226"
+    },
+    {
+      "id": "lenFGRnkE3RShlnA",
+      "title": "202612主打星Jo Malone",
+      "channel_name": "LINE購物品牌名店",
+      "channel_id": "@commercetw",
+      "type": "keyword",
+      "day": 1,
+      "keyword": "1227主打星-Jo Malone London官網",
+      "deep_link": "https://line.me/R/oaMessage/@commercetw/?1227主打星-Jo%20Malone%20London官網",
+      "page_url": "https://event.line.me/article/6b29406252231ba2aeba0687_5f21ae2897e59ddb20f2f8a304f660556cd9398e8af4aa62b32af1e567842d70?utm_source=OA\u0026utm_medium=brand_luckydraw\u0026utm_campaign=brandstar20261226"
     },
     {
       "id": "gHnL16NtCZhNhUp9",
@@ -18,9 +40,9 @@
       "channel_name": "LINE購物品牌名店",
       "channel_id": "@commercetw",
       "type": "keyword",
-      "day": 1,
-      "keyword": "1225限時購7",
-      "deep_link": "https://line.me/R/oaMessage/@commercetw/?1225限時購7",
+      "day": 2,
+      "keyword": "1226限時購8",
+      "deep_link": "https://line.me/R/oaMessage/@commercetw/?1226限時購8",
       "page_url": "https://event.line.me/article/6b0f9215ea8ab2f568a901dc_47f60111b95b9c775c30414b7d8e2b17763196217ef37db5b8dff753a9e5fa4f?utm_source=OA\u0026utm_medium=brand_luckydraw\u0026utm_campaign=brandCPC20261225"
     },
     {
@@ -29,9 +51,9 @@
       "channel_name": "LINE購物品牌名店",
       "channel_id": "@commercetw",
       "type": "keyword",
-      "day": 1,
-      "keyword": "1225掃貨團4",
-      "deep_link": "https://line.me/R/oaMessage/@commercetw/?1225掃貨團4",
+      "day": 2,
+      "keyword": "1226掃貨團4",
+      "deep_link": "https://line.me/R/oaMessage/@commercetw/?1226掃貨團4",
       "page_url": "https://event.line.me/article/6b29e0f27b607d0c3da69ac8_4d1a0efa1b46b91b32ad7cf031e264844da38016f4eb7e025c22682e47e5ece2?utm_source=OA\u0026utm_medium=brand_luckydraw\u0026utm_campaign=brandTP20261225"
     },
     {
@@ -40,10 +62,32 @@
       "channel_name": "LINE購物品牌名店",
       "channel_id": "@commercetw",
       "type": "keyword",
-      "day": 1,
-      "keyword": "1225集章爽5",
-      "deep_link": "https://line.me/R/oaMessage/@commercetw/?1225集章爽5",
+      "day": 2,
+      "keyword": "1226集章爽5",
+      "deep_link": "https://line.me/R/oaMessage/@commercetw/?1226集章爽5",
       "page_url": "https://event.line.me/article/6b29f7d55fd0ae5ae49e3011_a2b6bb151b895a421d9d966aba488d37f54d33726cf7ab0d795384df7eb23217?utm_source=OA\u0026utm_medium=brand_collectcard\u0026utm_campaign=brandcollectcard20261225"
+    },
+    {
+      "id": "10ONlrT1XrGLc35h",
+      "title": "12月週末廢到笑",
+      "channel_name": "LINE 禮物",
+      "channel_id": "@linegiftshoptw",
+      "type": "keyword",
+      "day": 22,
+      "keyword": "1226廢到笑",
+      "deep_link": "https://line.me/R/oaMessage/@linegiftshoptw/?1226廢到笑",
+      "page_url": "https://event.line.me/article/6afd76e159271da6182c2409_ab4779c2b1331f6993c8bde93c3f366fe9aa765242114b6421c80092446664e2?utm_source=OA\u0026utm_medium=giftshop_luckydraw\u0026utm_campaign=traffic_20261205_R1_0000_mass_mk_event_C19_P06_non_funnycrap1205"
+    },
+    {
+      "id": "L91DE3FP3N2SqN65",
+      "title": "202612正點好物雙重購 第八波",
+      "channel_name": "LINE 購物",
+      "channel_id": "@lineshopping_tw",
+      "type": "keyword",
+      "day": 1,
+      "keyword": "1226正點好物八",
+      "deep_link": "https://line.me/R/oaMessage/@lineshopping_tw/?1226正點好物八",
+      "page_url": "https://event.line.me/article/6b29f61aa983bd2c24062cb4_d7a82a61a83fa0367e1a78c019f45b30bdb5f63970e1d0772233522e38bcd1d6?utm_source=OA\u0026utm_medium=shopping_luckydraw\u0026utm_campaign=good20261226"
     },
     {
       "id": "fldgoU6xFZvltqLN",
@@ -51,9 +95,9 @@
       "channel_name": "LINE 購物",
       "channel_id": "@lineshopping_tw",
       "type": "keyword",
-      "day": 1,
-      "keyword": "1225行事曆四",
-      "deep_link": "https://line.me/R/oaMessage/@lineshopping_tw/?1225行事曆四",
+      "day": 2,
+      "keyword": "1226行事曆四",
+      "deep_link": "https://line.me/R/oaMessage/@lineshopping_tw/?1226行事曆四",
       "page_url": "https://event.line.me/article/6b289e5564030775b642b8ff_93b4bdc1a720ddac22b0d6a0e6400227aeb0146cbda1fb2463187f5b5e4a0561?utm_source=OA\u0026utm_medium=shopping_collectcard\u0026utm_campaign=calendar20261225"
     },
     {
@@ -62,9 +106,9 @@
       "channel_name": "LINE 購物",
       "channel_id": "@lineshopping_tw",
       "type": "keyword",
-      "day": 1,
-      "keyword": "1225正點好物七",
-      "deep_link": "https://line.me/R/oaMessage/@lineshopping_tw/?1225正點好物七",
+      "day": 2,
+      "keyword": "1227正點好物七",
+      "deep_link": "https://line.me/R/oaMessage/@lineshopping_tw/?1227正點好物七",
       "page_url": "https://event.line.me/article/6b29e03452231ba2aeba2309_5f45dbd7f5ec9d01079536d464e2cbfd2b6c717f08db3d5f0adea1bb3ba88f89?utm_source=OA\u0026utm_medium=shopping_luckydraw\u0026utm_campaign=good20261225"
     },
     {
@@ -73,9 +117,9 @@
       "channel_name": "LINE 購物",
       "channel_id": "@lineshopping_tw",
       "type": "keyword",
-      "day": 1,
-      "keyword": "1225放縱購四",
-      "deep_link": "https://line.me/R/oaMessage/@lineshopping_tw/?1225放縱購四",
+      "day": 2,
+      "keyword": "1226放縱購四",
+      "deep_link": "https://line.me/R/oaMessage/@lineshopping_tw/?1226放縱購四",
       "page_url": "https://event.line.me/article/6b28a104f3d272be31694397_899eee7de806de134b92346f0f530c749eccb33b4fce9af34f31f8dc7e445fb2?utm_source=OA\u0026utm_medium=shopping_luckydraw\u0026utm_campaign=crazy20261225"
     },
     {
@@ -84,9 +128,9 @@
       "channel_name": "LINE 購物",
       "channel_id": "@lineshopping_tw",
       "type": "keyword",
-      "day": 1,
-      "keyword": "1225聖誕冷知識",
-      "deep_link": "https://line.me/R/oaMessage/@lineshopping_tw/?1225聖誕冷知識",
+      "day": 2,
+      "keyword": "1227聖誕冷知識",
+      "deep_link": "https://line.me/R/oaMessage/@lineshopping_tw/?1227聖誕冷知識",
       "page_url": "https://event.line.me/article/6b2b2cbaff43a7dfc0eed730_f2b92ea61f520d336f59ed6067f76218fbd93d29f5225311794200bf3261b8e4?utm_source=OA\u0026utm_medium=shopping_luckydraw\u0026utm_campaign=quiz20261225"
     },
     {
@@ -95,9 +139,9 @@
       "channel_name": "LINE 購物",
       "channel_id": "@lineshopping_tw",
       "type": "keyword",
-      "day": 1,
-      "keyword": "1225主打星-Jo Malone London官網",
-      "deep_link": "https://line.me/R/oaMessage/@lineshopping_tw/?1225主打星-Jo%20Malone%20London官網",
+      "day": 2,
+      "keyword": "1227主打星-Jo Malone London官網",
+      "deep_link": "https://line.me/R/oaMessage/@lineshopping_tw/?1227主打星-Jo%20Malone%20London官網",
       "page_url": "https://event.line.me/article/6b29fdfd5fd0ae5ae49e34bc_f22c5c898c173206160cc60a7079a1302bc8681fa2097fecf5586bf5c66e2e29?utm_source=OA\u0026utm_medium=shopping_luckydraw\u0026utm_campaign=jomalone20261225"
     },
     {
@@ -106,10 +150,21 @@
       "channel_name": "LINE 購物",
       "channel_id": "@lineshopping_tw",
       "type": "keyword",
-      "day": 5,
-      "keyword": "1225大集合三",
-      "deep_link": "https://line.me/R/oaMessage/@lineshopping_tw/?1225大集合三",
+      "day": 6,
+      "keyword": "1227大集合三",
+      "deep_link": "https://line.me/R/oaMessage/@lineshopping_tw/?1227大集合三",
       "page_url": "https://event.line.me/article/6b2149180cd63c8e867f5124_39b858ba669d630d09afa7b21f4b15d4172ed5cf51d3ba09998b56b89c910ffb?utm_source=OA\u0026utm_medium=shopping_luckydraw\u0026utm_campaign=all20261221"
+    },
+    {
+      "id": "lQY9RHDsotcJQnP3",
+      "title": "MAKEUP FOREVER 話題主打星",
+      "channel_name": "LINE購物 夯話題",
+      "channel_id": "@twechottopic",
+      "type": "keyword",
+      "day": 1,
+      "keyword": "1226MAKE UP FOR EVER",
+      "deep_link": "https://line.me/R/oaMessage/@twechottopic/?1226MAKE%20UP%20FOR%20EVER",
+      "page_url": "https://event.line.me/article/6b2267b0f3d272be3167c321_a07176173796efe8a3a93be986f09cf36526f35af5e0cc39113d2068e32535ab?utm_source=OA\u0026utm_medium=hottopic_luckydraw\u0026utm_campaign=star20261226"
     },
     {
       "id": "MOGBKwvj1cVB61tP",
@@ -117,9 +172,9 @@
       "channel_name": "LINE購物 夯話題",
       "channel_id": "@twechottopic",
       "type": "keyword",
-      "day": 1,
-      "keyword": "1225快閃自由配",
-      "deep_link": "https://line.me/R/oaMessage/@twechottopic/?1225快閃自由配",
+      "day": 2,
+      "keyword": "1227快閃自由配",
+      "deep_link": "https://line.me/R/oaMessage/@twechottopic/?1227快閃自由配",
       "page_url": "https://event.line.me/article/6b1b69ea0970505add4056fd_835ff6cb31eed4386438a52fa97d6ee30c398d1e71f9f1f0c0eabf56b3e2713c?utm_source=OA\u0026utm_medium=hottopic_luckydraw\u0026utm_campaign=find202612plus"
     },
     {
@@ -128,9 +183,9 @@
       "channel_name": "LINE購物 夯話題",
       "channel_id": "@twechottopic",
       "type": "keyword",
-      "day": 1,
-      "keyword": "1225驚喜箱",
-      "deep_link": "https://line.me/R/oaMessage/@twechottopic/?1225驚喜箱",
+      "day": 2,
+      "keyword": "1226驚喜箱",
+      "deep_link": "https://line.me/R/oaMessage/@twechottopic/?1226驚喜箱",
       "page_url": "https://event.line.me/article/6b29523b201d6e455ea94ea3_980f82da96e14377aa91c34e340de046c990da893b7e05116531f8bf9ba197dc?utm_source=OA\u0026utm_medium=hottopic_luckydraw\u0026utm_campaign=surprise20261225"
     },
     {
@@ -139,19 +194,32 @@
       "channel_name": "LINE購物 夯話題",
       "channel_id": "@twechottopic",
       "type": "keyword",
-      "day": 1,
-      "keyword": "1225大聲公",
-      "deep_link": "https://line.me/R/oaMessage/@twechottopic/?1225大聲公",
+      "day": 2,
+      "keyword": "1226大聲公",
+      "deep_link": "https://line.me/R/oaMessage/@twechottopic/?1226大聲公",
       "page_url": "https://event.line.me/article/6b294a1d0cd63c8e86837284_a262b324ad6f5452802e0a95ccfe1e074d8ad9fc9490376cf184de2630b230bd?utm_source=OA\u0026utm_medium=hottopic_collectcard\u0026utm_campaign=collectcard20261225"
     },
     {
-      "id": "hDkPZkBIM8cOTFtu",
-      "title": "超級品牌日，好康大放送",
+      "id": "6NrMmK7HwJfQ2ydR",
+      "title": "12月搶購不等人",
       "channel_name": "LINE購物 夯話題",
       "channel_id": "@twechottopic",
-      "type": "other",
-      "day": 2,
-      "page_url": "https://event.line.me/article/6b08ff6ac18289cc0f5e8796_5318f543a8a62de5a19caa2d23c7c96ed8898b959125b7f284ee8051e502f15c?utm_source=OA\u0026utm_medium=hottopic_luckydraw\u0026utm_campaign=super20261224"
+      "type": "keyword",
+      "day": 22,
+      "keyword": "1226搶購不等人",
+      "deep_link": "https://line.me/R/oaMessage/@twechottopic/?1226搶購不等人",
+      "page_url": "https://event.line.me/article/6b110b9e31c8db4ef62877fc_23cbee25b79590a6006bcb593b20c3d5e77aa3fa45d762928d87090ccdd1d844?utm_source=OA\u0026utm_medium=hottopic_luckydraw\u0026utm_campaign=wait202612"
+    },
+    {
+      "id": "36pDN5Ss845kPZxz",
+      "title": "12月單日限定快閃報",
+      "channel_name": "LINE購物 夯話題",
+      "channel_id": "@twechottopic",
+      "type": "keyword",
+      "day": 22,
+      "keyword": "1226快閃報",
+      "deep_link": "https://line.me/R/oaMessage/@twechottopic/?1226快閃報",
+      "page_url": "https://event.line.me/article/6b10ebe3040037f51ec6387e_1de55c0e4cb8f71aeba784e582324b1386100525102e21155944851c23f28429?utm_source=OA\u0026utm_medium=hottopic_luckydraw\u0026utm_campaign=news202612"
     },
     {
       "id": "MY59hPwbbZ9qIQpz",
@@ -159,7 +227,7 @@
       "channel_name": "LINE 禮物",
       "channel_id": "@linegiftshoptw",
       "type": "other",
-      "day": 5,
+      "day": 6,
       "page_url": "https://giftshop-tw.line.me/external/sales2/cafein20261221/"
     },
     {
@@ -168,7 +236,7 @@
       "channel_name": "LINE 禮物",
       "channel_id": "@linegiftshoptw",
       "type": "other",
-      "day": 6,
+      "day": 7,
       "page_url": "https://event.line.me/article/6b1926c6539c0a2ee1f0a27d_c8bde8bb725803908563e64fcc972bd365ccd7f5efc6df8cc20ee149bbf48ba3?utm_source=OA\u0026utm_medium=giftshop_luckydraw\u0026utm_campaign=partner_success_20261220_R1_0000_mass_mk_event_C29_P03_winwin6666"
     },
     {
@@ -177,7 +245,7 @@
       "channel_name": "LINE 禮物",
       "channel_id": "@linegiftshoptw",
       "type": "other",
-      "day": 9,
+      "day": 10,
       "page_url": "https://event.line.me/article/6b1a4cd86ad9c0b10c202d63_f0214ae57e89d6909ee469016ead0ce3ba69ed2d321e2275ce80425bb4858560?utm_source=OA\u0026utm_medium=giftshop_luckydraw\u0026utm_campaign=buyer_20261217_O1_1400_segment_mk_event_C98_P05_202612VtoDLD"
     },
     {
@@ -186,7 +254,7 @@
       "channel_name": "LINE 禮物",
       "channel_id": "@linegiftshoptw",
       "type": "other",
-      "day": 10,
+      "day": 11,
       "page_url": "https://liff.line.me/1429440178-lwY6XWYD/collections/2571025?utm_source=OA\u0026utm_medium=giftshop_luckydraw\u0026utm_campaign=partner_success_20261216_N1_1300_mass_mk_event_C07_P02_10000126_77_20261216"
     },
     {
@@ -195,7 +263,7 @@
       "channel_name": "LINE 禮物",
       "channel_id": "@linegiftshoptw",
       "type": "other",
-      "day": 11,
+      "day": 12,
       "page_url": "https://event.line.me/article/6afd2b3921e13a7da06bd9f7_db102a8137b4f6ddcf8e1e4c520115158ec29d429f079a3572cf7791fa5bac50?utm_source=OA\u0026utm_medium=giftshop_luckydraw\u0026utm_campaign=traffic_20261215_R1_0000_mass_mk_event_C98_P06_non_FindSanta_202612"
     },
     {
@@ -204,7 +272,7 @@
       "channel_name": "LINE 禮物",
       "channel_id": "@linegiftshoptw",
       "type": "other",
-      "day": 12,
+      "day": 13,
       "page_url": "https://giftshop-tw.line.me/external/sales2/7-ELEVEN_20261214/"
     },
     {
@@ -213,7 +281,7 @@
       "channel_name": "LINE 禮物",
       "channel_id": "@linegiftshoptw",
       "type": "other",
-      "day": 12,
+      "day": 13,
       "page_url": "https://liff.line.me/1429440178-lwY6XWYD/collections/2575012?utm_source=OA\u0026utm_medium=giftshop_luckydraw\u0026utm_campaign=voucher_20261214_N1_0000_mass_mk_event_C05_P02_10000340_starbucks20261214"
     },
     {
@@ -222,7 +290,7 @@
       "channel_name": "LINE 禮物",
       "channel_id": "@linegiftshoptw",
       "type": "other",
-      "day": 16,
+      "day": 17,
       "page_url": "https://liff.line.me/1429440178-lwY6XWYD/collections/2573145?utm_source=OA\u0026utm_medium=giftshop_luckydraw\u0026utm_campaign=voucher_20261210_N1_1300_mass_mk_event_C07_P02_10000023_haagendazs20261210"
     },
     {
@@ -231,7 +299,7 @@
       "channel_name": "LINE 禮物",
       "channel_id": "@linegiftshoptw",
       "type": "other",
-      "day": 22,
+      "day": 23,
       "page_url": "https://giftshop-campaign.landpress.line.me/CommercetabQuickPollSCRATCH/?utm_source=OA\u0026utm_medium=giftshop_luckydraw\u0026utm_campaign=traffic_20261204_R1_0000_mass_mk_event_C98_P06_non_CommercetabQuickPollSCRATCH_202612"
     },
     {
@@ -240,7 +308,7 @@
       "channel_name": "LINE 禮物",
       "channel_id": "@linegiftshoptw",
       "type": "other",
-      "day": 25,
+      "day": 26,
       "page_url": "https://event.line.me/mgm/og6rXaZU4a4yRHUS?utm_source=OA\u0026utm_medium=giftshop_luckydraw\u0026utm_campaign=traffic_202612_R1_0000_mass_mk_event_C29_P05_non_giftshopmgm202612"
     },
     {
@@ -249,7 +317,7 @@
       "channel_name": "LINE 禮物",
       "channel_id": "@linegiftshoptw",
       "type": "other",
-      "day": 25,
+      "day": 26,
       "page_url": "https://event.line.me/mgm/icljSWaRGIRpAsF0?utm_source=OA\u0026utm_medium=giftshop_luckydraw\u0026utm_campaign=traffic_202612_R1_0000_mass_mk_event_C29_P05_non_psmgm202612"
     },
     {
@@ -258,7 +326,7 @@
       "channel_name": "LINE 禮物",
       "channel_id": "@linegiftshoptw",
       "type": "other",
-      "day": 25,
+      "day": 26,
       "page_url": "https://giftshop.landpress.line.me/lifeandfashion_202612?utm_source=OA\u0026utm_medium=giftshop_luckydraw\u0026utm_campaign=partner_success_20261123_N1_1300_mass_mk_event_C13_P03_multi_202611Loreal"
     },
     {
@@ -267,7 +335,7 @@
       "channel_name": "LINE 禮物",
       "channel_id": "@linegiftshoptw",
       "type": "other",
-      "day": 25,
+      "day": 26,
       "page_url": "https://event.line.me/mgm/YVIWrv49X1bdmAFg?utm_source=OA\u0026utm_medium=giftshop_luckydraw\u0026utm_campaign=partner_success_20261201_N1_1300_mass_mk_event_C29_P03_multi_Luxepicks_202612"
     },
     {
@@ -276,7 +344,7 @@
       "channel_name": "LINE 禮物",
       "channel_id": "@linegiftshoptw",
       "type": "other",
-      "day": 25,
+      "day": 26,
       "page_url": "https://event.line.me/mgm/QoFhFYh9W848VPwY?utm_source=OA\u0026utm_medium=giftshop_luckydraw\u0026utm_campaign=traffic_202612_R1_0000_mass_mk_event_C29_P05_non_psmgm202612"
     },
     {
@@ -285,7 +353,7 @@
       "channel_name": "LINE 禮物",
       "channel_id": "@linegiftshoptw",
       "type": "other",
-      "day": 25,
+      "day": 26,
       "page_url": "https://gift-shop.landpress.line.me/202612_1point/?utm_source=OA\u0026utm_medium=giftshop_luckydraw\u0026utm_campaign=buyer_20261201_N1_1300_mass_mk_event_C29_P06_multi_1Point"
     },
     {
@@ -294,7 +362,7 @@
       "channel_name": "LINE 禮物",
       "channel_id": "@linegiftshoptw",
       "type": "other",
-      "day": 25,
+      "day": 26,
       "page_url": "https://event.line.me/article/6afec002973fe4b3cb95ba7e_f79e4f0885edb47d817f5090930c23f7abc594a32f693138a81e4cc2da643749?utm_source=OA\u0026utm_medium=giftshop_luckydraw\u0026utm_campaign=traffic_20261201_R1_1300_mass_mk_event_C98_P06_non_ChristmasQuizShareMsgLD"
     },
     {
@@ -303,7 +371,7 @@
       "channel_name": "LINE購物 夯話題",
       "channel_id": "@twechottopic",
       "type": "other",
-      "day": 25,
+      "day": 26,
       "page_url": "https://event.line.me/article/6b090d51bfc9cb6b69b079a0_b3038dd45c9d1dbaf5bf2c3940a2c16f134c2ea856ecbc423a30c65f36e03b14?utm_source=OA\u0026utm_medium=hottopic_collectcard\u0026utm_campaign=collectcardbonus20261201"
     },
     {
@@ -312,7 +380,7 @@
       "channel_name": "LINE 購物",
       "channel_id": "@lineshopping_tw",
       "type": "other",
-      "day": 25,
+      "day": 26,
       "page_url": "https://event.line.me/article/6b090b28d610a417a30a5d7f_dc028c8f9a8e4244fb45bd7d0582b99a5b2c8c6d267946e79a978e17ec1eb742?utm_source=app_event\u0026utm_medium=APP_share\u0026utm_campaign=appshare20261201"
     },
     {
@@ -321,7 +389,7 @@
       "channel_name": "LINE 購物",
       "channel_id": "@lineshopping_tw",
       "type": "other",
-      "day": 25,
+      "day": 26,
       "page_url": "https://event.line.me/article/6b07e655173ec498926e8464_8b622e6aab27b749291d49bef24699f8796c7d804c1fdc6a3aa8879ceba32167?utm_source=app_event\u0026utm_medium=APP_open\u0026utm_campaign=appopen2612"
     },
     {
@@ -330,7 +398,7 @@
       "channel_name": "LINE 購物",
       "channel_id": "@lineshopping_tw",
       "type": "other",
-      "day": 25,
+      "day": 26,
       "page_url": "https://event.line.me/article/6b084cf5eb3c991ab6feadae_4fdf95e87c96a7a31c6f0e679c24cebbda7d34517d7b90c96037350c4a42a0fe?utm_source=OA\u0026utm_medium=shopping_collectcard\u0026utm_campaign=daily20261201"
     },
     {
@@ -339,7 +407,7 @@
       "channel_name": "LINE 禮物",
       "channel_id": "@linegiftshoptw",
       "type": "other",
-      "day": 25,
+      "day": 26,
       "page_url": "https://event.line.me/article/6b08ff1d74930dff86e39e36_fcedefcefdb90f700c0d6ddb23bb0d444432a736114671b0a42d07bb183a15be?utm_source=OA\u0026utm_medium=giftshop_luckydraw\u0026utm_campaign=partner_success_20261201_R1_0000_mass_mk_event_C98_P06_non_lifemarket2612"
     },
     {
@@ -348,7 +416,7 @@
       "channel_name": "LINE 禮物",
       "channel_id": "@linegiftshoptw",
       "type": "other",
-      "day": 25,
+      "day": 26,
       "page_url": "https://liff.line.me/1429440178-lwY6XWYD/collections/promotion/2570083?utm_source=OA\u0026utm_medium=giftshop_luckydraw\u0026utm_campaign=202612_luckygift"
     },
     {
@@ -357,7 +425,7 @@
       "channel_name": "LINE 禮物",
       "channel_id": "@linegiftshoptw",
       "type": "other",
-      "day": 25,
+      "day": 26,
       "page_url": "https://event.line.me/article/6b08ff7178c5cac1be56428d_dcad3aead34312376f90fe1ff46ce0c5cc0e7be63b111d6788a8ed784fc78431?utm_source=OA\u0026utm_medium=giftshop_luckydraw\u0026utm_campaign=partner_success_20261101_R1_0000_mass_mk_event_C98_P06_non_fragrancebook2611"
     },
     {
@@ -366,7 +434,7 @@
       "channel_name": "LINE 禮物",
       "channel_id": "@linegiftshoptw",
       "type": "other",
-      "day": 25,
+      "day": 26,
       "page_url": "https://event.line.me/article/6b08feb6c886e249e4efb703_8c56850e1d9569720a9595f8ee1ab5dfb08dec55a7bcbb2aa3ee97de63b2aadd?utm_source=OA\u0026utm_medium=giftshop_luckydraw\u0026utm_campaign=partner_success_20261201_R1_0000_mass_mk_event_C98_P06_non_foodmarket2612"
     },
     {
@@ -375,7 +443,7 @@
       "channel_name": "LINE 禮物",
       "channel_id": "@linegiftshoptw",
       "type": "other",
-      "day": 40,
+      "day": 41,
       "page_url": "https://liff.line.me/1429440178-lwY6XWYD/collections/2567213?utm_source=OA\u0026utm_medium=giftshop_luckydraw\u0026utm_campaign=202611mood"
     },
     {
@@ -384,7 +452,7 @@
       "channel_name": "LINE 禮物",
       "channel_id": "@linegiftshoptw",
       "type": "other",
-      "day": 86,
+      "day": 87,
       "page_url": "https://event.line.me/article/6ab5ee8f5e8dea265319e669_c65410b3d79dc8da3192046270b7668f66c6e1cd910e8ddb32f8302f107b2e92?utm_source=OA\u0026utm_medium=giftshop_luckydraw\u0026utm_campaign=202610luckygift_collectcard"
     },
     {
@@ -393,7 +461,7 @@
       "channel_name": "LINE 購物",
       "channel_id": "@lineshopping_tw",
       "type": "passport",
-      "day": 25,
+      "day": 26,
       "deep_link": "https://ec-bot-web.line.me/club?channelId=1530376675",
       "page_url": "https://event.line.me/article/6ae05714fe6fdbc7eec9a306_23bb8962e66f3ff2677fcca4b8a4e604b5d28992250db91026dcf90aeadcbf8c?utm_source=app_event\u0026utm_medium=App_1Psuper\u0026utm_campaign=appsuper2612"
     },
@@ -403,7 +471,7 @@
       "channel_name": "LINE 購物",
       "channel_id": "@lineshopping_tw",
       "type": "passport",
-      "day": 25,
+      "day": 26,
       "deep_link": "https://ec-bot-web.line.me/club?channelId=1530376675",
       "page_url": "https://event.line.me/article/6b093a365d0019bb3f1bd6d7_3b44ae3d0444fe5141618658361eceb980d03262bfcd826b3ab208c413a16538?utm_source=app_event\u0026utm_medium=APP_visiting\u0026utm_campaign=passportcc202612"
     },
@@ -413,7 +481,7 @@
       "channel_name": "LINE 購物",
       "channel_id": "@lineshopping_tw",
       "type": "passport",
-      "day": 25,
+      "day": 26,
       "deep_link": "https://ec-bot-web.line.me/mission/list?channelId=1530376675",
       "page_url": "https://event.line.me/article/6b08027fe5289e857e21c201_01c8396943ef8756155b21a59c515de428453ec39323bb1d58165e41575408b6?utm_source=app_event\u0026utm_medium=APP_dailyLD\u0026utm_campaign=appluckydraw20261201"
     },
@@ -423,7 +491,7 @@
       "channel_name": "LINE 購物",
       "channel_id": "@lineshopping_tw",
       "type": "passport",
-      "day": 25,
+      "day": 26,
       "deep_link": "https://ec-bot-web.line.me/club?channelId=1530376675",
       "page_url": "https://event.line.me/article/6b07ed3c5d0019bb3f1b787d_a116e1dac14bf92fe4fbb41c9804c3eb757f9128d9c4eedc9a174e708268eea0?utm_source=app_event\u0026utm_medium=App_2Psuper\u0026utm_campaign=appsuperdouble_2612"
     },
@@ -433,7 +501,7 @@
       "channel_name": "LINE 禮物",
       "channel_id": "@linegiftshoptw",
       "type": "poll",
-      "day": 10,
+      "day": 11,
       "deep_link": "https://event.line.me/poll/4w1iUQy3M9OqeoZr?utm_source=OA\u0026utm_medium=giftshop_luckydraw\u0026utm_campaign=traffic_20261216_R1_0000_mass_mk_event_C98_P06_non_1216Vote_BerryPicking",
       "page_url": "https://event.line.me/poll/4w1iUQy3M9OqeoZr?utm_source=OA\u0026utm_medium=giftshop_luckydraw\u0026utm_campaign=traffic_20261216_R1_0000_mass_mk_event_C98_P06_non_1216Vote_BerryPicking"
     },
@@ -443,7 +511,7 @@
       "channel_name": "LINE購物 夯話題",
       "channel_id": "@twechottopic",
       "type": "share",
-      "day": 1,
+      "day": 2,
       "deep_link": "https://event.line.me/s/3qZVJLME0Tln",
       "page_url": "https://event.line.me/article/6b2b7302bf2941ac08cb09e0_e141ce05d2077c07dfc1ee0fd71692d9f73e9da7b689a8e916056b2377113685?utm_source=OA\u0026utm_medium=hottopic_luckydraw\u0026utm_campaign=share20261225"
     },
@@ -453,7 +521,7 @@
       "channel_name": "LINE 禮物",
       "channel_id": "@linegiftshoptw",
       "type": "share",
-      "day": 17,
+      "day": 18,
       "deep_link": "https://event.line.me/s/2mxjmO9E1s8N",
       "page_url": "https://event.line.me/article/6b0e7bb4e5289e857e237950_715b3b5cd88e2cb37517b8f7768997bae3a75d7d1fb3eefb64244351b779df8c?utm_source=OA\u0026utm_medium=giftshop_luckydraw\u0026utm_campaign=traffic_20261209_R1_0000_mass_mk_event_C98_P06_non_giftshopmgmsticker202612"
     },
@@ -463,7 +531,7 @@
       "channel_name": "LINE 禮物",
       "channel_id": "@linegiftshoptw",
       "type": "share",
-      "day": 24,
+      "day": 25,
       "deep_link": "https://event.line.me/s/aQJ1wDeWps0P",
       "page_url": "https://event.line.me/article/6b03f651cf4f32777af7acab_f2041debe94a82c1d81f82c03a7c6d9a4de56fedc87330cc59ba20345d8a7363?utm_source=OA\u0026utm_medium=giftshop_luckydraw\u0026utm_campaign=traffic_20261202_R1_0000_mass_mk_event_C98_P06_non_Tigergiftshopmgm20261202"
     },
@@ -473,7 +541,7 @@
       "channel_name": "LINE 禮物",
       "channel_id": "@linegiftshoptw",
       "type": "share",
-      "day": 24,
+      "day": 25,
       "deep_link": "https://event.line.me/s/q1eqMbmrdSZ1",
       "page_url": "https://event.line.me/article/6b08026eea8ab2f568a70b64_dcd6563ca8a94a7980ef0bcb2e381557b83f9b25aa1ab2123e74ed17f5a7b3c0?utm_source=OA\u0026utm_medium=giftshop_luckydraw\u0026utm_campaign=traffic_20261202_R1_0000_mass_mk_event_C98_P06_non_20261202everydayshare1points"
     },
@@ -483,7 +551,7 @@
       "channel_name": "LINE 禮物",
       "channel_id": "@linegiftshoptw",
       "type": "share",
-      "day": 25,
+      "day": 26,
       "deep_link": "https://event.line.me/s/eLMDQVJ6jfNw",
       "page_url": "https://event.line.me/article/6b07ed831905d67b638e9ba4_8557756ef9a7eb6a22a293e2aa3db8dc8a913f10c2d83141d3cd3a8133264133?utm_source=OA\u0026utm_medium=giftshop_luckydraw\u0026utm_campaign=traffic_20261201_R1_1300_mass_mk_event_C98_P06_non_Sharegiftingevent202612"
     },
@@ -493,7 +561,7 @@
       "channel_name": "LINE 禮物",
       "channel_id": "@linegiftshoptw",
       "type": "share",
-      "day": 25,
+      "day": 26,
       "deep_link": "https://event.line.me/s/YpaKNx7bvi71",
       "page_url": "https://event.line.me/article/6b07fa414af9d9a3f1d66af1_0dbf6e7ed31f69ba54e617ec1715f71d80f1c1fd0d99a72f8c397b902d1c7dd8?utm_source=OA\u0026utm_medium=giftshop_luckydraw\u0026utm_campaign=traffic_20261201_R1_0000_mass_mk_event_C98_P06_non_giftshopsharems202612mission"
     }
